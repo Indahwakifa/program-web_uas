@@ -1,0 +1,157 @@
+/* Tema utama aplikasi
+ * Palet warna:
+ * - Primary: #2563eb (biru)
+ * - Accent:  #f97316 (oranye)
+ * - Soft bg: #f1f5f9 (abu kebiruan lembut)
+ */
+
+body {
+	 font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+	 background-color: #f1f5f9;
+}
+
+/* Navbar lebih lembut dengan shadow */
+.navbar {
+	 box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
+}
+
+.navbar-brand {
+	 font-weight: 600;
+}
+
+.navbar-nav .nav-link {
+	 font-weight: 500;
+	 position: relative;
+}
+
+.navbar-nav .nav-link::after {
+	 content: '';
+	 position: absolute;
+	 left: 0;
+	 bottom: 0.1rem;
+	 width: 0;
+	 height: 2px;
+	 background: linear-gradient(90deg, #f97316, #22c55e);
+	 transition: width 0.2s ease;
+}
+
+.navbar-nav .nav-link:hover::after,
+.navbar-nav .nav-link:focus::after {
+	 width: 100%;
+}
+
+/* Container konten */
+.container {
+	 max-width: 1100px;
+}
+
+/* Kartu umum */
+.card {
+	 border-radius: 0.75rem;
+}
+
+.card.shadow-sm {
+	 box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+}
+
+/* Tombol utama */
+.btn-primary {
+	 background: linear-gradient(135deg, #2563eb, #1d4ed8);
+	 border-color: #1d4ed8;
+}
+
+.btn-primary:hover {
+	 background: linear-gradient(135deg, #1d4ed8, #1e40af);
+	 border-color: #1e40af;
+}
+
+.btn-success {
+	 background: linear-gradient(135deg, #22c55e, #16a34a);
+	 border-color: #16a34a;
+}
+
+.btn-success:hover {
+	 background: linear-gradient(135deg, #16a34a, #15803d);
+	 border-color: #15803d;
+}
+
+.btn-warning {
+	 background: #f97316;
+	 border-color: #ea580c;
+	 color: #fff;
+}
+
+.btn-warning:hover {
+	 background: #ea580c;
+	 border-color: #c2410c;
+	 color: #fff;
+}
+
+.btn-danger {
+	 background: #ef4444;
+	 border-color: #dc2626;
+}
+
+.btn-danger:hover {
+	 background: #dc2626;
+	 border-color: #b91c1c;
+}
+
+/* Tabel data */
+.table {
+	 background-color: #ffffff;
+}
+
+.table thead th {
+	 border-bottom-width: 1px;
+	 font-size: 0.9rem;
+	 text-transform: uppercase;
+	 letter-spacing: 0.04em;
+}
+
+.table-striped > tbody > tr:nth-of-type(odd) > * {
+	 --bs-table-accent-bg: #f9fafb;
+}
+
+/* Alert */
+.alert {
+	 border-radius: 0.75rem;
+}
+
+/* Footer */
+footer {
+	 background-color: transparent;
+}
+
+footer .text-muted {
+	 color: #6b7280 !important;
+}
+
+/* Halaman login & landing */
+body.bg-light.d-flex.align-items-center {
+	 background: radial-gradient(circle at top, #e0f2fe 0, #f1f5f9 55%, #e5e7eb 100%);
+}
+
+.card .form-label {
+	 font-weight: 500;
+}
+
+input.form-control:focus,
+textarea.form-control:focus,
+select.form-select:focus {
+	 border-color: #2563eb;
+	 box-shadow: 0 0 0 0.15rem rgba(37, 99, 235, 0.25);
+}
+
+/* Badge atau teks kecil role di navbar */
+.navbar-text {
+	 font-size: 0.85rem;
+	 color: #e5e7eb;
+}
+
+@media (max-width: 576px) {
+	 .navbar-text {
+	 	 margin-bottom: 0.5rem;
+	 }
+}
+
